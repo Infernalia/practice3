@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/practice3/static/js/main.885f2424.js",
+    "static/js/453.9e2c3ad5.chunk.js": "/practice3/static/js/453.9e2c3ad5.chunk.js",
+    "index.html": "/practice3/index.html",
+    "main.885f2424.js.map": "/practice3/static/js/main.885f2424.js.map",
+    "453.9e2c3ad5.chunk.js.map": "/practice3/static/js/453.9e2c3ad5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.885f2424.js"
+  ]
+}
